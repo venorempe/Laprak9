@@ -1,0 +1,4 @@
+Halo dunia
+Belajar Python itu menyenangkan
+Baris ketiga
+Baris tambahan di file 2
